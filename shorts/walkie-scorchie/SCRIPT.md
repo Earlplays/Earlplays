@@ -17,7 +17,7 @@ Londoners called it the Walkie-Talkie, because it gets fatter as it goes up.
 And its whole south side was one giant curved wall of glass.
 One sunny morning, a man parked his Jaguar on the street below and went to work.
 A couple of hours later, the wing mirror had drooped, the badge had warped, and the panels had gone soft.
-Down the street, a shop's doormat was smoking, and bicycle seats were blistering.
+Down the street, a shop's carpet got singed, and bicycle seats were blistering.
 So reporters brought a frying pan, cracked an egg into the sunbeam, and it fried.
 The hot spot measured over ninety degrees, hotter than a sauna.
 Luckily, it only happened for about two hours a day.
