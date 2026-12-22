@@ -1,2 +1,5 @@
 node_modules/
 out/
+*.venv/
+walkie-scorchie/align/voice16.raw
+walkie-scorchie/audio/stems/
