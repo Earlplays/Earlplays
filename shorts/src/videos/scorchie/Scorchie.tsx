@@ -53,7 +53,7 @@ const Inner: React.FC<{ id: number }> = ({ id }) => {
     grade: new GradeEffect(GRADES.day, GRADE_STRENGTH.day),
     grain: new GrainEffect({ amount: 0.025, cellPx: 1.5 }), // film grain, OFF by default (inputProps post.grain): the reference measures no grain and it quadruples the file size
   }), [camera, scene]);
-  useEffect(() => () => fx.ink.dispose(), [fx]);
+  useEffect(() => () => { try { if (typeof fx.ink.dispose === "function") fx.ink.dispose(); } catch { /* already released by the composer */ } }, [fx]);
   const post = useMemo(() => (
     <EffectComposer multisampling={Number((getInputProps() as { msaa?: number }).msaa ?? 4)}>
       {on.ink ? <primitive object={fx.ink} dispose={null} /> : null}
